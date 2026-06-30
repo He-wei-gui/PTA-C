@@ -1,0 +1,1 @@
+bool palindrome( char *s );

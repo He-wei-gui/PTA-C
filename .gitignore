@@ -1,0 +1,18 @@
+# 临时脚本与日志
+reextract_all.py
+regen_all.py
+*.log
+reextract_log.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+_*_tmp/

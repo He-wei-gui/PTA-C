@@ -1,0 +1,1 @@
+char *getmonth( int n );

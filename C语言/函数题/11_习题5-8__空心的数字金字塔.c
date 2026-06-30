@@ -1,0 +1,1 @@
+void hollowPyramid( int n );

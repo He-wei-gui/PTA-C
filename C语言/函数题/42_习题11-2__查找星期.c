@@ -1,0 +1,1 @@
+int getindex( char *s );

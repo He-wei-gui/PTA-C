@@ -1,0 +1,1 @@
+void dectobin( int n );
